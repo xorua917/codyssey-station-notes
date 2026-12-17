@@ -2,9 +2,12 @@
 
 ## 공개 배포본
 
-GitHub Pages에서 새 브라우저 세션을 열어 서울 리전의 Supabase와 연결되는지 확인했습니다. 홈과 목록에 정동진역·군산역·서울역 세 장이 표시됐습니다. 영동선으로 필터링하면 정동진역 한 장이 남았고, 상세를 열 때 해당 ID를 조회한 Data API가 HTTP 200을 반환했습니다. 로그아웃한 상태로 작성·계정 주소를 열면 로그인 화면으로 이동했습니다. [역노트 열기](https://xorua917.github.io/codyssey-station-notes/) · [최초로 성공한 배포 실행](https://github.com/xorua917/codyssey-station-notes/actions/runs/50036569317/attempts/2)
+[역노트 열기](https://xorua917.github.io/codyssey-station-notes/) · [배포 화면 캡처 · 데스크톱](screenshots/home-desktop.webp) · [모바일](screenshots/home-mobile.webp) · [최초로 성공한 배포 실행](https://github.com/xorua917/codyssey-station-notes/actions/runs/50036569317/attempts/2)
 
-원격 SQL Editor에서도 새 UUID에 `검증역`을 등록한 뒤 `수정검증역`으로 바꾸고 그 행을 삭제했습니다. 실제 테이블에서 영향을 받은 행 수는 등록 1, 수정 1, 삭제 1이었고 같은 UUID를 다시 조회한 결과는 0행이었습니다. 모든 변경을 한 트랜잭션 안에서 끝내 공개 견본 수는 3건으로 유지됐습니다.
+| 실행 환경 | 확인한 순서와 결과 |
+| --- | --- |
+| 배포 웹사이트 · 새 브라우저 세션 | 홈과 목록에서 정동진역·군산역·서울역 3건 조회 → 영동선으로 필터링해 정동진역 1건 확인 → 상세에서 해당 ID 조회 HTTP 200. 로그아웃 상태의 작성·계정 주소는 로그인 화면으로 연결됐습니다. |
+| 서울 리전 Supabase · SQL Editor | 새 UUID로 `검증역` 등록 1행 → `수정검증역`으로 수정 1행 → 같은 행 삭제 1행 → 같은 UUID 재조회 0행. 한 트랜잭션에서 끝내 공개 견본 3건을 보존했습니다. |
 
 ## 실행한 검사
 
@@ -20,9 +23,7 @@ GitHub Pages에서 새 브라우저 세션을 열어 서울 리전의 Supabase�
 
 브라우저 오류·지연 검사는 동일한 상황을 재현하기 위해 격리한 HTTP 응답을 사용했습니다. 위 공개 배포본 검사는 배포된 페이지에서 실제 Supabase를 호출했습니다.
 
-## 화면
-
-[데스크톱 홈](screenshots/home-desktop.webp) · [모바일 홈](screenshots/home-mobile.webp)
+## 작성 화면 · 로컬 브라우저 테스트
 
 ![역 이름과 방문 메모를 입력한 뒤 오른쪽 승차권에 같은 값이 표시된 작성 화면](screenshots/form-preview.webp)
 

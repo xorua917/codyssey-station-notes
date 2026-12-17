@@ -2,6 +2,8 @@
 
 철도역에 다녀온 날의 노선과 풍경을 승차권 모양의 카드에 기록하는 React SPA입니다. 처음 방문하면 정동진·군산·서울역의 합성 견본 세 장을 볼 수 있습니다. 로그인하면 내 기록장을 열어 방문 기록을 작성하고 다시 찾아볼 수 있습니다.
 
+[배포된 역노트 열기](https://xorua917.github.io/codyssey-station-notes/) · [방문 기록 목록](https://xorua917.github.io/codyssey-station-notes/#/notes)
+
 ![정동진·군산·서울역 견본이 표시된 역노트 홈](docs/screenshots/home-desktop.webp)
 
 ## 실행 방법
